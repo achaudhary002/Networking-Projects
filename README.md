@@ -1,7 +1,7 @@
 # Networking Projects Portfolio
 
 This repository contains Enterprise Networking Projects including Packet Tracer files, Lab Documentation, and some diagrams.  
-Each project folder contains Packet Tracer File and Lab Documentations specific to the particular project. Like I already mentioned, these are my Lab Files when I was learning Networking following my instructor from Gurutech Network Solutions. The Lab Activity Word Documents are all his work. If you want to do lab using WORD document I provide, and reference it to my Packet Tracer File, it'll work great. My Packet Tracer Files have all the "commands and configurations" I manually typed myself that you can use it as a reference.
+Each project folder contains Packet Tracer File and Lab Documentations specific to the particular project. Like I already mentioned, these are my Lab Files when I was learning Networking following my instructor from Gurutech Network Solutions. The Lab Creations are all his work. I followed his Document and did it from the Scratch. If you want to do lab using WORD document I provide, and reference it to my Packet Tracer File, it'll work great. My Packet Tracer Files have all the "commands and configurations" I manually typed myself that you can use it as a reference.
 
 ---
 
